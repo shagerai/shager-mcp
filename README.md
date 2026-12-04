@@ -40,7 +40,7 @@ Or as a plugin:
 
 ### Cursor
 
-Install Shager from the Cursor Marketplace, or add `mcp.json` from this repo to `~/.cursor/mcp.json`.
+Install Shager from the Cursor Marketplace, or add `.mcp.json` from this repo to `~/.cursor/mcp.json`.
 
 ### VS Code (GitHub Copilot)
 
@@ -66,6 +66,29 @@ Shager is in the ChatGPT app directory and in Claude's connector directory. Sear
 
 Make an API key in the Shager app (Account, then "Connect an agent") and send it as `Authorization: Bearer shgr_...`. The REST API covers the same actions: [OpenAPI](https://app.shager.ai/api/v1/openapi.json).
 
+## Skills
+
+Ready-made instructions that teach an agent to use Shager well. Install them with:
+
+```bash
+npx skills add shagerai/shager-mcp
+```
+
+- [`shager`](skills/shager/SKILL.md): access, the posting flow, quality and safety rules.
+- [`shager-schedule-posts`](skills/shager-schedule-posts/SKILL.md): one post to many accounts, each network at its own hour.
+- [`shager-auto-replies`](skills/shager-auto-replies/SKILL.md): automatic replies to comments and messages, and comments by hand.
+- [`shager-results-report`](skills/shager-results-report/SKILL.md): how posts did, and a report for a client.
+
+The repo is also an [Agent Plugin](https://agent-plugins.org/specification) (`plugin.json`, `mcp.json`, `skills/`), and [AGENTS.md](AGENTS.md) holds the rules for coding agents.
+
+## Documentation server
+
+A second, public MCP server answers questions about Shager from its documentation. Read-only, no sign-in, no account access:
+
+```
+https://app.shager.ai/api/mcp/docs
+```
+
 ## Links
 
 - Guide for agents: https://shager.ai/agents
@@ -74,6 +97,6 @@ Make an API key in the Shager app (Account, then "Connect an agent") and send it
 - Privacy: https://shager.ai/privacy
 - Contact: hello@shager.ai
 
-This repo holds only the connection files. The server itself is run by Shager.
+This repo holds only the connection files and skills. The server itself is run by Shager.
 
 MIT license.
