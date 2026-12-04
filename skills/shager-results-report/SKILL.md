@@ -1,6 +1,6 @@
 ---
 name: shager-results-report
-description: Read how social posts did with Shager and turn it into a report: views, likes, comments, shares, saves, link clicks and follower growth per post, account and network. Use when a person asks how their posts or accounts performed, what worked, when to post, or wants a report for a client.
+description: "Read how social posts did with Shager and turn it into a report: views, likes, comments, shares, saves, link clicks and follower growth per post, account and network. Use when a person asks how their posts or accounts performed, what worked, when to post, or wants a report for a client."
 ---
 
 # Results and reports with Shager

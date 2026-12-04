@@ -1,6 +1,6 @@
 ---
 name: shager-auto-replies
-description: Set up automatic replies to comments and direct messages with Shager, for example sending a link or a file to everyone who comments a keyword. Use when a person wants a comment-to-message automation, a lead magnet, or wants to read, answer, hide or delete comments on their posts.
+description: "Set up automatic replies to comments and direct messages with Shager, for example sending a link or a file to everyone who comments a keyword. Use when a person wants a comment-to-message automation, a lead magnet, or wants to read, answer, hide or delete comments on their posts."
 ---
 
 # Automatic replies and comments with Shager

@@ -1,6 +1,6 @@
 ---
 name: shager
-description: Distribute posts and videos to many social accounts through Shager (MCP or REST), with per-account tracked links, client approvals and analytics (views, likes, comments, followers, clicks). Use when a creator wants to prepare and schedule a post to one or more of their accounts: Facebook Pages, Instagram professional accounts, YouTube channels, X (Twitter) accounts, LinkedIn personal profiles, TikTok accounts, Bluesky accounts, Telegram channels, Mastodon accounts, Threads profiles, Pinterest business accounts, Tumblr blogs and Google Business Profiles. Facebook, Instagram, Threads and Google Business Profile are awaiting the networks' approval.
+description: "Distribute posts and videos to many social accounts through Shager (MCP or REST), with per-account tracked links, client approvals and analytics (views, likes, comments, followers, clicks). Use when a creator wants to prepare and schedule a post to one or more of their accounts: Facebook Pages, Instagram professional accounts, YouTube channels, X (Twitter) accounts, LinkedIn personal profiles, TikTok accounts, Bluesky accounts, Telegram channels, Mastodon accounts, Threads profiles, Pinterest business accounts, Tumblr blogs and Google Business Profiles. Facebook, Instagram, Threads and Google Business Profile are awaiting the networks' approval."
 ---
 
 # Using Shager

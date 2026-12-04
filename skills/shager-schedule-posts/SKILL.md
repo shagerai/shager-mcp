@@ -1,6 +1,6 @@
 ---
 name: shager-schedule-posts
-description: Prepare one post for many social accounts with Shager and schedule it, each network at its own hour. Use when a person asks to post, schedule or plan content (a video, photos or text) to their Instagram, TikTok, YouTube, LinkedIn, X, Facebook or other accounts.
+description: "Prepare one post for many social accounts with Shager and schedule it, each network at its own hour. Use when a person asks to post, schedule or plan content (a video, photos or text) to their Instagram, TikTok, YouTube, LinkedIn, X, Facebook or other accounts."
 ---
 
 # Schedule a post with Shager
