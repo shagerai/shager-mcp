@@ -22,6 +22,7 @@ Shager's MCP server is `https://app.shager.ai/api/mcp` (OAuth sign-in; the perso
 - Write a different caption per account with `per_channel`. The same text on many accounts looks like spam.
 - A different hour per network in one post: `schedule_at` is the earliest send and `per_channel.delay_minutes` moves an account later (Instagram 9:00, LinkedIn 12:00 means 180 on LinkedIn).
 - Don't know when to post? `get_best_times` returns each account's best hours and `next_times` ready for `schedule_at`.
+- The workspace has regular `posting_times`? `schedule_at: "next_slot"` takes the next free one.
 - A week or a month at once: `create_posts` takes up to 25 posts. `validate_only` checks them all first.
 - One file for every network: `fit_shape` and `fit_length` make a copy in each network's shape and length. The original is untouched.
 - TikTok needs `per_channel.tiktok_privacy` (from `list_channels`). YouTube needs `youtube_made_for_kids`.

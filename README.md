@@ -76,6 +76,8 @@ npx skills add shagerai/shager-mcp
 
 - [`shager`](skills/shager/SKILL.md): access, the posting flow, quality and safety rules.
 - [`shager-schedule-posts`](skills/shager-schedule-posts/SKILL.md): one post to many accounts, each network at its own hour.
+- [`shager-plan-week`](skills/shager-plan-week/SKILL.md): plan a week of posts with a person and fill their regular posting times.
+- [`shager-video-to-posts`](skills/shager-video-to-posts/SKILL.md): turn one video, talk or article into posts for each network.
 - [`shager-auto-replies`](skills/shager-auto-replies/SKILL.md): automatic replies to comments and messages, and comments by hand.
 - [`shager-results-report`](skills/shager-results-report/SKILL.md): how posts did, and a report for a client.
 
