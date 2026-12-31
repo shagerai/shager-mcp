@@ -4,7 +4,7 @@
 
 <img src="assets/logo.png" width="96" alt="Shager logo" align="right">
 
-[Shager](https://shager.ai) runs your social media for you: write one post, send it to all your accounts, each network at its own hour, then answer comments and see what worked. This repo connects it to your AI agent.
+[Shager](https://shager.ai) runs your social media for you: write one post, send it to all your accounts, each network at its own hour, and see what worked. This repo connects it to your AI agent.
 
 There is nothing to install or run. Shager is a hosted MCP server:
 
@@ -18,8 +18,6 @@ The first time your agent connects, a Shager window opens in your browser. Sign 
 
 - **Publish:** drafts, scheduled posts and threads to Facebook, Instagram, TikTok, YouTube, X, LinkedIn, Pinterest, Threads, Bluesky, Mastodon, Telegram, Tumblr and Google Business Profile. Different text per network, a first comment, photos and videos. Facebook, Instagram, Threads and Google Business Profile open to everyone as each network finishes its review of Shager.
 - **Check before it posts:** each network's limits (length, video size, aspect ratio) are checked before anything goes out.
-- **Comments:** read, reply, hide or delete comments on your posts.
-- **Auto-replies:** reply to a keyword in a comment with a private message, a link or a file, the way lead magnets work.
 - **Results:** views, likes, comments, shares, saves, link clicks and follower growth, per post, account and network.
 - **Clients and teams:** separate workspaces per client, approval links for clients, team roles.
 
@@ -84,7 +82,6 @@ npx skills add shagerai/shager-mcp
 - [`shager-schedule-posts`](skills/shager-schedule-posts/SKILL.md): one post to many accounts, each network at its own hour.
 - [`shager-plan-week`](skills/shager-plan-week/SKILL.md): plan a week of posts with a person and fill their regular posting times.
 - [`shager-video-to-posts`](skills/shager-video-to-posts/SKILL.md): turn one video, talk or article into posts for each network.
-- [`shager-auto-replies`](skills/shager-auto-replies/SKILL.md): automatic replies to comments and messages, and comments by hand.
 - [`shager-results-report`](skills/shager-results-report/SKILL.md): how posts did, and a report for a client.
 
 The repo is also an [Agent Plugin](https://agent-plugins.org/specification) (`plugin.json`, `mcp.json`, `skills/`), and [AGENTS.md](AGENTS.md) holds the rules for coding agents.

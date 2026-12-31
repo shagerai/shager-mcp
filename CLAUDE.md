@@ -4,7 +4,7 @@ Instructions for AI coding agents (Claude Code, Cursor, Windsurf, Copilot, Codex
 
 ## What this repo is
 
-Connection files and skills for [Shager](https://shager.ai), a hosted service that publishes one post to many social accounts, answers comments and shows results. There is no server code here and nothing to build or run. The servers are hosted:
+Connection files and skills for [Shager](https://shager.ai), a hosted service that publishes one post to many social accounts and shows results. There is no server code here and nothing to build or run. The servers are hosted:
 
 - Product MCP server: `https://app.shager.ai/api/mcp` (Streamable HTTP, OAuth sign-in, a person approves)
 - Documentation MCP server: `https://app.shager.ai/api/mcp/docs` (public, read-only, no sign-in)
