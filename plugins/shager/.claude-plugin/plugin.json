@@ -6,6 +6,7 @@
   "homepage": "https://shager.ai/agents",
   "repository": "https://github.com/shagerai/shager-mcp",
   "license": "MIT",
+  "icon": ".claude-plugin/icon.png",
   "privacyPolicyUrl": "https://shager.ai/privacy",
   "keywords": ["social media", "scheduling", "publishing", "analytics"]
 }
