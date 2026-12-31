@@ -1,5 +1,7 @@
 # Shager MCP server
 
+[![Shager MCP connector](https://glama.ai/mcp/connectors/ai.shager/shager/badges/score.svg)](https://glama.ai/mcp/connectors/ai.shager/shager)
+
 <img src="assets/logo.png" width="96" alt="Shager logo" align="right">
 
 [Shager](https://shager.ai) runs your social media for you: write one post, send it to all your accounts, each network at its own hour, then answer comments and see what worked. This repo connects it to your AI agent.
@@ -40,7 +42,11 @@ Or as a plugin:
 
 ### Cursor
 
-Install Shager from the Cursor Marketplace, or add `.mcp.json` from this repo to `~/.cursor/mcp.json`.
+Add this to `~/.cursor/mcp.json`:
+
+```json
+{ "mcpServers": { "shager": { "url": "https://app.shager.ai/api/mcp" } } }
+```
 
 ### VS Code (GitHub Copilot)
 

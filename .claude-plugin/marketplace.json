@@ -1,5 +1,6 @@
 {
   "name": "shager",
+  "description": "Shager for Claude Code: plan, schedule and publish social media posts to many accounts, and see the results.",
   "owner": { "name": "Shager", "email": "hello@shager.ai" },
   "plugins": [
     {
