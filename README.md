@@ -16,7 +16,7 @@ The first time your agent connects, a Shager window opens in your browser. Sign 
 
 ## What your agent can do
 
-- **Publish:** drafts, scheduled posts and threads to Facebook, Instagram, TikTok, YouTube, X, LinkedIn, Pinterest, Threads, Bluesky, Mastodon, Telegram, Tumblr and Google Business Profile. Different text per network, a first comment, photos and videos. Facebook, Instagram, Threads and Google Business Profile open to everyone as each network finishes its review of Shager.
+- **Publish:** drafts, scheduled posts and threads to Facebook, Instagram, TikTok, YouTube, X, LinkedIn, Pinterest, Threads, Bluesky, Mastodon, Telegram, Tumblr and Google Business Profile. Different text per network, a first comment, photos and videos. Facebook, Instagram and Threads are open in early access, by invitation. Google Business Profile isn't open for connecting yet.
 - **Check before it posts:** each network's limits (length, video size, aspect ratio) are checked before anything goes out.
 - **Results:** views, likes, comments, shares, saves, link clicks and follower growth, per post, account and network.
 - **Clients and teams:** separate workspaces per client, approval links for clients, team roles.

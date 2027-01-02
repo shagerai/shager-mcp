@@ -121,7 +121,7 @@ class ShagerDraft(BaseTool):
     not_good_for = [
         "publishing without a person: this tool only saves drafts",
         "offline hand-off without an account (use export_bundle)",
-        "Facebook, Instagram and Threads without early access: Shager is waiting for Meta's approval",
+        "Facebook, Instagram and Threads without an invitation: they are in early access",
     ]
 
     input_schema = {

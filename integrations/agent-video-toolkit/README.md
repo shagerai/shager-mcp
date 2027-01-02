@@ -14,7 +14,7 @@ Made by the team behind Shager. Shager is a hosted service, not open source; thi
 Open to every account: YouTube, TikTok, X, LinkedIn personal profiles, Pinterest business accounts, Bluesky,
 Telegram channels, Mastodon and Tumblr.
 
-Waiting for the networks' approval, early access only: Facebook, Instagram, Threads and Google Business Profile.
+Early access, by invitation: Facebook, Instagram and Threads. Not open for connecting yet: Google Business Profile.
 
 ## Install
 

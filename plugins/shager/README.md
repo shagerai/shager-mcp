@@ -12,7 +12,7 @@ Tell Claude what you want to post and where. It checks the post against each net
 - **Client approval.** Send a link, and the post waits until your client approves.
 - **Results.** Views, likes, comments, clicks and followers for each account and post, where the network reports them.
 
-YouTube, TikTok, X, LinkedIn, Bluesky, Telegram, Mastodon, Pinterest and Tumblr are open to everyone. Facebook, Instagram, Threads and Google Business Profile open as each network finishes its review of Shager.
+YouTube, TikTok, X, LinkedIn, Bluesky, Telegram, Mastodon, Pinterest and Tumblr are open to everyone. Facebook, Instagram and Threads are open in early access, by invitation. Google Business Profile isn't open for connecting yet.
 
 ## Before you start
 
